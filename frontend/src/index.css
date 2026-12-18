@@ -1,0 +1,8 @@
+@import './styles/exact-ui.css';
+
+#root {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
